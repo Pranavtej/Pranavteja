@@ -11,7 +11,7 @@ export default function Home() {
     <>
     <div className="mx-5 sm:mx-0 flex flex-col space-y-5 max-w-xl">
       <img
-        src="https://media.licdn.com/dms/image/v2/D5603AQGE4ScNgqWlDg/profile-displayphoto-scale_400_400/B56ZrLpReqJQAg-/0/1764353186388?e=1773273600&v=beta&t=EnM1W0adjvMif7cHF5NRh9L3pYx3QGEV16dCyi1vSEI"
+        src="images/profile.png"
         alt="Profile Picture"
         width={60}
         height={60}
@@ -35,6 +35,15 @@ export default function Home() {
       <p className="mt-6 text-base text-zinc-600">
         I also maintain projects like{" "}
         <a
+          href="https://coders.gallery"
+          target="_blank"
+          rel="noreferrer noopener"
+          className="underline underline-offset-4 text-zinc-800 font-semibold"
+        >
+          coders.gallery
+        </a>
+         {/* ,{" "} */}
+        <a
           href="https://destination-changer.vercel.app"
           target="_blank"
           rel="noreferrer noopener"
@@ -42,7 +51,7 @@ export default function Home() {
         >
           destination-changer
         </a>
-        {/* ,{" "} */}
+       
         {/* <a
           href="https:"
           target="_blank"
