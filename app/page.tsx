@@ -42,7 +42,7 @@ export default function Home() {
         >
           coders.gallery
         </a>
-         {/* ,{" "} */}
+         ,{" "}
         <a
           href="https://destination-changer.vercel.app"
           target="_blank"
