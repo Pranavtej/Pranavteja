@@ -8,7 +8,7 @@ const projects = [
     description:
       "Building AI-powered products in stealth mode.",
     link: { href: "#", label: "Stealth" },
-    from : "Dec 2026",
+    from : "Oct 2026",
     to : "Present",
     logo: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64'><rect width='64' height='64' rx='12' fill='%2327272a'/><text x='32' y='42' font-size='30' text-anchor='middle' fill='white' font-family='sans-serif'>S</text></svg>",
   },
@@ -19,7 +19,7 @@ const projects = [
       "Contributing to the scalable microservices with Node.js, automated CI/CD pipelines, and built client onboarding platform. Contributed to mobile app development with React Native and core product modules, improving system efficiency and client experience.",
     link: { href: "https://inncircles.com", label: "inncircles.com" },
     from : "July 2024",
-    to : "Dec 2026",
+    to : "Oct 2026",
     logo: "https://media.licdn.com/dms/image/v2/D560BAQH2atLOtsDBsg/company-logo_200_200/company-logo_200_200/0/1730198147125/inncirclesarena_logo?e=1748476800&v=beta&t=agTLyl_Qy28gC1X6qP-WgUvXKzvda1tbStZ3Dz0JL6s"  
    },
   {
